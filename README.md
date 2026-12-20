@@ -4,7 +4,7 @@
 During monthly close, FP&A teams burn hours chasing P&L variances that are pure timing noise—quarter-end revenue pull-forwards, predictable quarterly rebate accruals, and one-off equipment breakdowns. Meanwhile, static materiality rules ($\pm 10\%$ / $\pm \$X$) cry wolf constantly, and trailing moving averages adapt too slowly when a real carrier rate reset or chronic overtime creep begins eroding margin.
 
 ## Methodology (Conceptual Overview)
-Adapted from my MBA thesis (*Harmonic and Statistical Synthesis*, Edgewood University, 2025), this framework replaces destructive outlier clipping ($\pm 3\sigma$ trimming) with a non-destructive three-stage causal pipeline:
+Adapted from my MBA thesis (*Harmonic and Statistical Synthesis*), this framework replaces destructive outlier clipping ($\pm 3\sigma$ trimming) with a non-destructive three-stage causal pipeline:
 
 1. **Jump-Robust Harmonic Seasonality Isolation:** Extracts recurring annual and quarterly cadences using Laplace-weighted estimation so isolated spikes do not corrupt seasonal factors.
 2. **Boundary-Stabilized Spectral Low-Pass Filtering:** Smooths high-frequency monthly noise while stabilizing right-edge (current close) distortion and avoiding Gibbs ringing around structural shifts.
