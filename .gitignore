@@ -1,0 +1,30 @@
+# IP Protection — hard block against accidental engine or calibration leaks
+*private_engine*
+*harmonic_fpa*
+*calibration*.json
+*calibration*.yaml
+*.pkl
+*.joblib
+
+# Prevent real or employer financial data from ever entering Git
+data/raw/
+data/internal/
+*.xlsx
+*.xls
+*.db
+*.duckdb
+*.duckdb.wal
+
+# Python, PyCharm, and Quarto build artifacts
+.venv/
+__pycache__/
+*.pyc
+.egg-info/
+dist/
+build/
+.idea/
+.pytest_cache/
+_site/
+*_files/
+report/*.html
+report/*.pdf

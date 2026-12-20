@@ -1,0 +1,8 @@
+Model,False_Alarms_Count,False_Alarm_Rate_Pct,Spike_Rejection_Pct,Structural_Recall_Pct,Step_Detection_Latency_Mo,Drift_Detection_Latency_Mo,Trend_Tracking_MAPE_Pct
+Harmonic-RLT (Thesis Engine),6,8.5,87.5,31.6,1.0,8.0,5.78
+Trailing MA-3,6,8.5,25.0,10.5,0.0,,10.31
+Trailing MA-6,6,8.5,25.0,5.3,2.0,,10.54
+Simple Exp. Smoothing (SES),7,9.9,12.5,10.5,1.0,,10.29
+Damped-Trend Holt,7,9.9,12.5,5.3,1.0,,10.64
+Trailing MA-12,8,11.3,0.0,0.0,,,9.63
+Static Materiality (±% & ±$),37,52.1,0.0,52.6,0.0,8.0,9.63

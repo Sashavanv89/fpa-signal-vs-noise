@@ -1,0 +1,1 @@
+"""Public FP&A Signal vs. Noise synthetic testbed, baselines, and reporting utilities."""

@@ -1,0 +1,32 @@
+### `public_showcase/report/executive_variance_brief.qmd`
+```markdown
+---
+title: "Monthly P&L Variance Intelligence: Signal vs. Noise"
+subtitle: "Executive Close Scorecard & Synthetic Benchmark Proof-of-Concept"
+author: "Alexander Van Voorhis, MBA, LSSBB"
+format:
+  html:
+    toc: true
+    theme: cosmo
+    embed-resources: true
+execute:
+  echo: false
+  warning: false
+---
+
+## Executive Summary
+
+Standard monthly close variance reviews face an operational trade-off: static materiality rules ($\pm 10\%$ / $\pm \$X$) and short moving averages fire false alarms on predictable seasonal swings, timing pull-forwards, and one-off maintenance spikes—while long moving averages react too slowly when a real vendor reset or overtime creep begins eroding margin.
+
+This brief benchmarks a **non-destructive Harmonic-Laplace Signal Filter** against six legacy FP&A baselines across a synthetic 5-line P&L testbed with known ground-truth events, evaluated strictly causally with zero future look-ahead.
+
+> **IP & Data Governance Note:** All ledger data below is 100% synthetic. Core transform calibration and scoring algorithms reside in a separate private repository.
+
+## Latest Close CFO Scorecard
+
+```{python}
+import pandas as pd
+from IPython.display import display, Markdown
+
+scorecard = pd.read_csv("../artifacts/cfo_scorecard_latest.csv")
+display(Markdown(scorecard.to_markdown(index=False)))

@@ -1,0 +1,13 @@
+LICENSE
+README.md
+pyproject.toml
+src/fpa_signal_noise_showcase.egg-info/PKG-INFO
+src/fpa_signal_noise_showcase.egg-info/SOURCES.txt
+src/fpa_signal_noise_showcase.egg-info/dependency_links.txt
+src/fpa_signal_noise_showcase.egg-info/requires.txt
+src/fpa_signal_noise_showcase.egg-info/top_level.txt
+src/showcase/__init__.py
+src/showcase/baselines.py
+src/showcase/charts.py
+src/showcase/evaluation.py
+src/showcase/synthetic_pnl.py
